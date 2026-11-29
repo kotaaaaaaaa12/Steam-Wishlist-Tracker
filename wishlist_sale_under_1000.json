@@ -2,247 +2,241 @@
   {
     "appid": 4000,
     "name": "Garry's Mod",
-    "final_price": 490.0,
+    "final_price": 490,
     "discount_percent": 50
   },
   {
     "appid": 107410,
     "name": "Arma 3",
-    "final_price": 950.0,
+    "final_price": 950,
     "discount_percent": 75
   },
   {
     "appid": 244710,
     "name": "Shelter",
-    "final_price": 510.0,
+    "final_price": 510,
     "discount_percent": 70
   },
   {
     "appid": 275100,
     "name": "Shelter 2",
-    "final_price": 840.0,
+    "final_price": 840,
     "discount_percent": 70
   },
   {
     "appid": 285900,
     "name": "Gang Beasts",
-    "final_price": 920.0,
+    "final_price": 920,
     "discount_percent": 60
   },
   {
     "appid": 301970,
     "name": "Screencheat",
-    "final_price": 340.0,
+    "final_price": 340,
     "discount_percent": 80
   },
   {
     "appid": 322500,
     "name": "SUPERHOT",
-    "final_price": 749.0,
+    "final_price": 749,
     "discount_percent": 70
   },
   {
     "appid": 386940,
     "name": "Ultimate Chicken Horse",
-    "final_price": 720.0,
+    "final_price": 720,
     "discount_percent": 55
   },
   {
     "appid": 604240,
     "name": "Shotgun Farmers",
-    "final_price": 480.0,
+    "final_price": 480,
     "discount_percent": 60
   },
   {
     "appid": 768450,
     "name": "NUTS",
-    "final_price": 280.0,
+    "final_price": 280,
     "discount_percent": 90
   },
   {
     "appid": 1222680,
     "name": "Need for Speed™ Heat",
-    "final_price": 475.0,
+    "final_price": 475,
     "discount_percent": 95
   },
   {
     "appid": 1262540,
     "name": "Need for Speed™",
-    "final_price": 390.0,
+    "final_price": 390,
     "discount_percent": 87
   },
   {
     "appid": 1262560,
     "name": "Need for Speed™ Most Wanted",
-    "final_price": 400.0,
+    "final_price": 400,
     "discount_percent": 80
   },
   {
     "appid": 1262580,
     "name": "Need for Speed™ Payback",
-    "final_price": 465.0,
+    "final_price": 465,
     "discount_percent": 85
   },
   {
     "appid": 1262600,
     "name": "Need for Speed™ Rivals",
-    "final_price": 440.0,
+    "final_price": 440,
     "discount_percent": 78
   },
   {
     "appid": 1272840,
     "name": "Dordogne",
-    "final_price": 744.0,
+    "final_price": 744,
     "discount_percent": 70
   },
   {
     "appid": 1281640,
     "name": "Medic: Pacific War",
-    "final_price": 750.0,
+    "final_price": 750,
     "discount_percent": 25
   },
   {
     "appid": 1328660,
     "name": "Need for Speed™ Hot Pursuit Remastered",
-    "final_price": 465.0,
+    "final_price": 465,
     "discount_percent": 85
   },
   {
     "appid": 1336490,
     "name": "Against the Storm アゲインスト・ザ・ストーム",
-    "final_price": 596.0,
+    "final_price": 596,
     "discount_percent": 80
   },
   {
     "appid": 1509510,
     "name": "Settlement Survival",
-    "final_price": 575.0,
+    "final_price": 575,
     "discount_percent": 75
   },
   {
     "appid": 1693980,
     "name": "Dead Space",
-    "final_price": 870.0,
+    "final_price": 870,
     "discount_percent": 90
   },
   {
     "appid": 1749860,
     "name": "Lushfoil Photography Sim",
-    "final_price": 800.0,
+    "final_price": 800,
     "discount_percent": 50
   },
   {
     "appid": 1846380,
     "name": "Need for Speed™ Unbound",
-    "final_price": 970.0,
+    "final_price": 970,
     "discount_percent": 90
   },
   {
     "appid": 1999360,
     "name": "Placid Plastic Duck Simulator",
-    "final_price": 155.0,
+    "final_price": 155,
     "discount_percent": 50
   },
   {
     "appid": 2055410,
     "name": "The Kindeman Remedy",
-    "final_price": 290.0,
+    "final_price": 290,
     "discount_percent": 50
   },
   {
     "appid": 2698420,
     "name": "Restore Your Island",
-    "final_price": 910.0,
+    "final_price": 910,
     "discount_percent": 30
   },
   {
     "appid": 2708450,
     "name": "Oh Deer",
-    "final_price": 572.0,
+    "final_price": 572,
     "discount_percent": 35
-  },
-  {
-    "appid": 2737070,
-    "name": "Crime Simulator",
-    "final_price": 849.0,
-    "discount_percent": 50
   },
   {
     "appid": 3168600,
     "name": "Among Us 3D",
-    "final_price": 660.0,
+    "final_price": 660,
     "discount_percent": 40
   },
   {
     "appid": 3436030,
     "name": "IDLE BOSS RUSH",
-    "final_price": 945.0,
+    "final_price": 945,
     "discount_percent": 30
   },
   {
     "appid": 3526710,
     "name": "Everything is Crab: 生物進化ローグライト",
-    "final_price": 960.0,
+    "final_price": 960,
     "discount_percent": 20
   },
   {
     "appid": 3784030,
     "name": "RACCOIN: Coin Pusher Roguelike",
-    "final_price": 910.0,
+    "final_price": 910,
     "discount_percent": 30
   },
   {
     "appid": 3799100,
     "name": "SIDE EFFECTS",
-    "final_price": 348.0,
+    "final_price": 348,
     "discount_percent": 40
   },
   {
     "appid": 3833430,
     "name": "Red Passport: Ticket to Russia",
-    "final_price": 368.0,
+    "final_price": 368,
     "discount_percent": 60
   },
   {
     "appid": 3986100,
     "name": "ゲームショップ斜陽",
-    "final_price": 966.0,
+    "final_price": 966,
     "discount_percent": 30
   },
   {
     "appid": 4197890,
     "name": "The Last Cat in the Universe",
-    "final_price": 633.0,
+    "final_price": 633,
     "discount_percent": 30
   },
   {
     "appid": 4255580,
     "name": "Mouse X",
-    "final_price": 312.0,
+    "final_price": 312,
     "discount_percent": 20
   },
   {
     "appid": 4635290,
     "name": "Grave Mistakes 〜幽々しき事態〜",
-    "final_price": 885.0,
+    "final_price": 885,
     "discount_percent": 25
   },
   {
     "appid": 4754740,
     "name": "Market Chain 98",
-    "final_price": 724.0,
+    "final_price": 724,
     "discount_percent": 20
   },
   {
     "appid": 5052300,
     "name": "Cloudgazer: A Game About Watching Clouds",
-    "final_price": 260.0,
+    "final_price": 260,
     "discount_percent": 34
   },
   {
     "appid": 5318160,
     "name": "Cable Management Simulator",
-    "final_price": 589.0,
+    "final_price": 589,
     "discount_percent": 10
   }
 ]
