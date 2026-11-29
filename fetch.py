@@ -61,7 +61,7 @@ for item in items:
         continue
 
     discount = price["discount_percent"]
-    final_price = price["final"] / 100
+    final_price = price["final"] // 100  # 整数にする
 
     if discount > 0 and final_price <= 1000:
         results.append({
