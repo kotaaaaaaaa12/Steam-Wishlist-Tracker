@@ -48,12 +48,6 @@
     "discount_percent": 55
   },
   {
-    "appid": 604240,
-    "name": "Shotgun Farmers",
-    "final_price": 480,
-    "discount_percent": 60
-  },
-  {
     "appid": 768450,
     "name": "NUTS",
     "final_price": 280,
@@ -150,6 +144,18 @@
     "discount_percent": 50
   },
   {
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 910,
+    "discount_percent": 30
+  },
+  {
+    "appid": 3168600,
+    "name": "Among Us 3D",
+    "final_price": 660,
+    "discount_percent": 40
+  },
+  {
     "appid": 3436030,
     "name": "IDLE BOSS RUSH",
     "final_price": 945,
@@ -178,12 +184,6 @@
     "name": "Red Passport: Ticket to Russia",
     "final_price": 368,
     "discount_percent": 60
-  },
-  {
-    "appid": 3986100,
-    "name": "ゲームショップ斜陽",
-    "final_price": 966,
-    "discount_percent": 30
   },
   {
     "appid": 4197890,
