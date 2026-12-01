@@ -30,24 +30,6 @@
     "discount_percent": 60
   },
   {
-    "appid": 301970,
-    "name": "Screencheat",
-    "final_price": 340,
-    "discount_percent": 80
-  },
-  {
-    "appid": 386940,
-    "name": "Ultimate Chicken Horse",
-    "final_price": 720,
-    "discount_percent": 55
-  },
-  {
-    "appid": 768450,
-    "name": "NUTS",
-    "final_price": 280,
-    "discount_percent": 90
-  },
-  {
     "appid": 1222680,
     "name": "Need for Speed™ Heat",
     "final_price": 475,
@@ -108,6 +90,12 @@
     "discount_percent": 75
   },
   {
+    "appid": 1687550,
+    "name": "くまのレストラン",
+    "final_price": 975,
+    "discount_percent": 25
+  },
+  {
     "appid": 1693980,
     "name": "Dead Space",
     "final_price": 870,
@@ -126,6 +114,12 @@
     "discount_percent": 90
   },
   {
+    "appid": 1928690,
+    "name": "Bionic Bay / バイオニックベイ",
+    "final_price": 725,
+    "discount_percent": 75
+  },
+  {
     "appid": 1999360,
     "name": "Placid Plastic Duck Simulator",
     "final_price": 155,
@@ -138,16 +132,10 @@
     "discount_percent": 50
   },
   {
-    "appid": 2698420,
-    "name": "Restore Your Island",
-    "final_price": 910,
-    "discount_percent": 30
-  },
-  {
-    "appid": 2708450,
-    "name": "Oh Deer",
-    "final_price": 572,
-    "discount_percent": 35
+    "appid": 2653170,
+    "name": "One Way Up",
+    "final_price": 460,
+    "discount_percent": 50
   },
   {
     "appid": 3168600,
@@ -196,12 +184,6 @@
     "name": "Market Chain 98",
     "final_price": 724,
     "discount_percent": 20
-  },
-  {
-    "appid": 5067360,
-    "name": "Thank You Bus Driver",
-    "final_price": 173,
-    "discount_percent": 75
   },
   {
     "appid": 5318160,
