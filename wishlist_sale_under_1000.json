@@ -90,6 +90,12 @@
     "discount_percent": 75
   },
   {
+    "appid": 1659040,
+    "name": "HITMAN World of Assassination",
+    "final_price": 340,
+    "discount_percent": 90
+  },
+  {
     "appid": 1687550,
     "name": "くまのレストラン",
     "final_price": 975,
@@ -126,12 +132,6 @@
     "discount_percent": 50
   },
   {
-    "appid": 2055410,
-    "name": "The Kindeman Remedy",
-    "final_price": 290,
-    "discount_percent": 50
-  },
-  {
     "appid": 2653170,
     "name": "One Way Up",
     "final_price": 460,
@@ -156,6 +156,12 @@
     "discount_percent": 20
   },
   {
+    "appid": 3651480,
+    "name": "Only Up 3",
+    "final_price": 493,
+    "discount_percent": 15
+  },
+  {
     "appid": 3784030,
     "name": "RACCOIN: Coin Pusher Roguelike",
     "final_price": 910,
@@ -166,6 +172,12 @@
     "name": "SIDE EFFECTS",
     "final_price": 348,
     "discount_percent": 40
+  },
+  {
+    "appid": 3834090,
+    "name": "YAPYAP",
+    "final_price": 840,
+    "discount_percent": 30
   },
   {
     "appid": 4197890,
@@ -184,11 +196,5 @@
     "name": "Market Chain 98",
     "final_price": 724,
     "discount_percent": 20
-  },
-  {
-    "appid": 5318160,
-    "name": "Cable Management Simulator",
-    "final_price": 589,
-    "discount_percent": 10
   }
 ]
