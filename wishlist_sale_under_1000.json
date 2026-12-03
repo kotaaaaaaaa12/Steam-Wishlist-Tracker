@@ -1,11 +1,5 @@
 [
   {
-    "appid": 4000,
-    "name": "Garry's Mod",
-    "final_price": 490,
-    "discount_percent": 50
-  },
-  {
     "appid": 107410,
     "name": "Arma 3",
     "final_price": 950,
@@ -132,10 +126,22 @@
     "discount_percent": 50
   },
   {
+    "appid": 2300840,
+    "name": "Subliminal",
+    "final_price": 960,
+    "discount_percent": 20
+  },
+  {
     "appid": 2653170,
     "name": "One Way Up",
     "final_price": 460,
     "discount_percent": 50
+  },
+  {
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 910,
+    "discount_percent": 30
   },
   {
     "appid": 3168600,
@@ -180,6 +186,12 @@
     "discount_percent": 30
   },
   {
+    "appid": 4190710,
+    "name": "Shady job",
+    "final_price": 568,
+    "discount_percent": 42
+  },
+  {
     "appid": 4197890,
     "name": "The Last Cat in the Universe",
     "final_price": 633,
@@ -190,11 +202,5 @@
     "name": "Grave Mistakes 〜幽々しき事態〜",
     "final_price": 885,
     "discount_percent": 25
-  },
-  {
-    "appid": 4754740,
-    "name": "Market Chain 98",
-    "final_price": 724,
-    "discount_percent": 20
   }
 ]
