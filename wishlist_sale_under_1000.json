@@ -1,23 +1,5 @@
 [
   {
-    "appid": 107410,
-    "name": "Arma 3",
-    "final_price": 950,
-    "discount_percent": 75
-  },
-  {
-    "appid": 244710,
-    "name": "Shelter",
-    "final_price": 510,
-    "discount_percent": 70
-  },
-  {
-    "appid": 275100,
-    "name": "Shelter 2",
-    "final_price": 840,
-    "discount_percent": 70
-  },
-  {
     "appid": 285900,
     "name": "Gang Beasts",
     "final_price": 920,
@@ -46,12 +28,6 @@
     "name": "Superliminal",
     "final_price": 920,
     "discount_percent": 60
-  },
-  {
-    "appid": 1272840,
-    "name": "Dordogne",
-    "final_price": 744,
-    "discount_percent": 70
   },
   {
     "appid": 1281640,
@@ -111,6 +87,18 @@
     "appid": 2653170,
     "name": "One Way Up",
     "final_price": 460,
+    "discount_percent": 50
+  },
+  {
+    "appid": 3168600,
+    "name": "Among Us 3D",
+    "final_price": 660,
+    "discount_percent": 40
+  },
+  {
+    "appid": 3244220,
+    "name": "A Game About Digging A Hole™",
+    "final_price": 290,
     "discount_percent": 50
   },
   {
