@@ -24,34 +24,28 @@
     "discount_percent": 60
   },
   {
-    "appid": 1222680,
-    "name": "Need for Speed™ Heat",
-    "final_price": 475,
-    "discount_percent": 95
+    "appid": 381210,
+    "name": "デッドバイデイライト",
+    "final_price": 999,
+    "discount_percent": 60
   },
   {
-    "appid": 1262540,
-    "name": "Need for Speed™",
-    "final_price": 390,
-    "discount_percent": 87
-  },
-  {
-    "appid": 1262560,
-    "name": "Need for Speed™ Most Wanted",
-    "final_price": 400,
+    "appid": 493340,
+    "name": "プラネットコースター",
+    "final_price": 916,
     "discount_percent": 80
   },
   {
-    "appid": 1262580,
-    "name": "Need for Speed™ Payback",
-    "final_price": 465,
+    "appid": 870780,
+    "name": "Control Ultimate Edition",
+    "final_price": 675,
     "discount_percent": 85
   },
   {
-    "appid": 1262600,
-    "name": "Need for Speed™ Rivals",
-    "final_price": 440,
-    "discount_percent": 78
+    "appid": 1049410,
+    "name": "Superliminal",
+    "final_price": 920,
+    "discount_percent": 60
   },
   {
     "appid": 1272840,
@@ -64,12 +58,6 @@
     "name": "Medic: Pacific War",
     "final_price": 750,
     "discount_percent": 25
-  },
-  {
-    "appid": 1328660,
-    "name": "Need for Speed™ Hot Pursuit Remastered",
-    "final_price": 465,
-    "discount_percent": 85
   },
   {
     "appid": 1336490,
@@ -96,22 +84,10 @@
     "discount_percent": 25
   },
   {
-    "appid": 1693980,
-    "name": "Dead Space",
-    "final_price": 870,
-    "discount_percent": 90
-  },
-  {
     "appid": 1749860,
     "name": "Lushfoil Photography Sim",
     "final_price": 800,
     "discount_percent": 50
-  },
-  {
-    "appid": 1846380,
-    "name": "Need for Speed™ Unbound",
-    "final_price": 970,
-    "discount_percent": 90
   },
   {
     "appid": 1928690,
@@ -136,18 +112,6 @@
     "name": "One Way Up",
     "final_price": 460,
     "discount_percent": 50
-  },
-  {
-    "appid": 2698420,
-    "name": "Restore Your Island",
-    "final_price": 910,
-    "discount_percent": 30
-  },
-  {
-    "appid": 3168600,
-    "name": "Among Us 3D",
-    "final_price": 660,
-    "discount_percent": 40
   },
   {
     "appid": 3456800,
@@ -196,6 +160,24 @@
     "name": "The Last Cat in the Universe",
     "final_price": 633,
     "discount_percent": 30
+  },
+  {
+    "appid": 4421010,
+    "name": "Bills Must Be Paid",
+    "final_price": 724,
+    "discount_percent": 20
+  },
+  {
+    "appid": 4436560,
+    "name": "We Need More Humans!",
+    "final_price": 543,
+    "discount_percent": 40
+  },
+  {
+    "appid": 4634560,
+    "name": "絨毯を洗うゲーム",
+    "final_price": 560,
+    "discount_percent": 20
   },
   {
     "appid": 4635290,
