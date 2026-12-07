@@ -12,10 +12,22 @@
     "discount_percent": 80
   },
   {
+    "appid": 600480,
+    "name": "Megaquarium",
+    "final_price": 945,
+    "discount_percent": 70
+  },
+  {
     "appid": 613100,
     "name": "ハウスフリッパー",
     "final_price": 280,
     "discount_percent": 90
+  },
+  {
+    "appid": 770490,
+    "name": "Death in the Water",
+    "final_price": 175,
+    "discount_percent": 50
   },
   {
     "appid": 870780,
@@ -30,6 +42,12 @@
     "discount_percent": 60
   },
   {
+    "appid": 1082430,
+    "name": "Before Your Eyes",
+    "final_price": 120,
+    "discount_percent": 90
+  },
+  {
     "appid": 1120320,
     "name": "Builder Simulator",
     "final_price": 230,
@@ -42,22 +60,28 @@
     "discount_percent": 25
   },
   {
+    "appid": 1338840,
+    "name": "Death in the Water 2",
+    "final_price": 680,
+    "discount_percent": 60
+  },
+  {
     "appid": 1509510,
     "name": "Settlement Survival",
     "final_price": 575,
     "discount_percent": 75
   },
   {
+    "appid": 1586860,
+    "name": "Bonesaw",
+    "final_price": 226,
+    "discount_percent": 66
+  },
+  {
     "appid": 1659040,
     "name": "HITMAN World of Assassination",
     "final_price": 340,
     "discount_percent": 90
-  },
-  {
-    "appid": 1687550,
-    "name": "くまのレストラン",
-    "final_price": 975,
-    "discount_percent": 25
   },
   {
     "appid": 1926520,
@@ -84,18 +108,6 @@
     "discount_percent": 70
   },
   {
-    "appid": 2300840,
-    "name": "Subliminal",
-    "final_price": 960,
-    "discount_percent": 20
-  },
-  {
-    "appid": 2653170,
-    "name": "One Way Up",
-    "final_price": 460,
-    "discount_percent": 50
-  },
-  {
     "appid": 3244220,
     "name": "A Game About Digging A Hole™",
     "final_price": 290,
@@ -108,10 +120,10 @@
     "discount_percent": 60
   },
   {
-    "appid": 3614130,
-    "name": "Shelves and Sorcery: Tidy Up the Enchanted Shop",
-    "final_price": 632,
-    "discount_percent": 20
+    "appid": 3503440,
+    "name": "Astro Prospector",
+    "final_price": 348,
+    "discount_percent": 40
   },
   {
     "appid": 3651480,
@@ -150,6 +162,12 @@
     "discount_percent": 25
   },
   {
+    "appid": 4170200,
+    "name": "Data Center",
+    "final_price": 920,
+    "discount_percent": 20
+  },
+  {
     "appid": 4190710,
     "name": "Shady job",
     "final_price": 568,
@@ -184,5 +202,17 @@
     "name": "Grave Mistakes 〜幽々しき事態〜",
     "final_price": 885,
     "discount_percent": 25
+  },
+  {
+    "appid": 4456110,
+    "name": "アストロ採掘社",
+    "final_price": 400,
+    "discount_percent": 20
+  },
+  {
+    "appid": 5207980,
+    "name": "OUTLIER",
+    "final_price": 545,
+    "discount_percent": 38
   }
 ]
