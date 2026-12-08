@@ -132,12 +132,6 @@
     "discount_percent": 40
   },
   {
-    "appid": 3651480,
-    "name": "Only Up 3",
-    "final_price": 493,
-    "discount_percent": 15
-  },
-  {
     "appid": 3799100,
     "name": "SIDE EFFECTS",
     "final_price": 348,
@@ -208,11 +202,5 @@
     "name": "アストロ採掘社",
     "final_price": 400,
     "discount_percent": 20
-  },
-  {
-    "appid": 5207980,
-    "name": "OUTLIER",
-    "final_price": 545,
-    "discount_percent": 38
   }
 ]
