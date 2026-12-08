@@ -1,5 +1,11 @@
 [
   {
+    "appid": 367520,
+    "name": "Hollow Knight",
+    "final_price": 850,
+    "discount_percent": 50
+  },
+  {
     "appid": 381210,
     "name": "デッドバイデイライト",
     "final_price": 999,
@@ -130,12 +136,6 @@
     "name": "Only Up 3",
     "final_price": 493,
     "discount_percent": 15
-  },
-  {
-    "appid": 3784030,
-    "name": "RACCOIN: Coin Pusher Roguelike",
-    "final_price": 910,
-    "discount_percent": 30
   },
   {
     "appid": 3799100,
