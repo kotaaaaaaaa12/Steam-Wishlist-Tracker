@@ -54,16 +54,16 @@
     "discount_percent": 90
   },
   {
+    "appid": 1092790,
+    "name": "Inscryption",
+    "final_price": 512,
+    "discount_percent": 75
+  },
+  {
     "appid": 1120320,
     "name": "Builder Simulator",
     "final_price": 230,
     "discount_percent": 90
-  },
-  {
-    "appid": 1281640,
-    "name": "Medic: Pacific War",
-    "final_price": 750,
-    "discount_percent": 25
   },
   {
     "appid": 1338840,
@@ -90,6 +90,12 @@
     "discount_percent": 90
   },
   {
+    "appid": 1817490,
+    "name": "Poppy Playtime - Chapter 2",
+    "final_price": 690,
+    "discount_percent": 40
+  },
+  {
     "appid": 1926520,
     "name": "Ambulance Life: A Paramedic Simulator",
     "final_price": 850,
@@ -100,6 +106,12 @@
     "name": "Bionic Bay / バイオニックベイ",
     "final_price": 725,
     "discount_percent": 75
+  },
+  {
+    "appid": 1943950,
+    "name": "Escape the Backrooms",
+    "final_price": 840,
+    "discount_percent": 30
   },
   {
     "appid": 1999360,
@@ -150,12 +162,6 @@
     "discount_percent": 67
   },
   {
-    "appid": 3799100,
-    "name": "SIDE EFFECTS",
-    "final_price": 348,
-    "discount_percent": 40
-  },
-  {
     "appid": 3834090,
     "name": "YAPYAP",
     "final_price": 840,
@@ -186,12 +192,6 @@
     "discount_percent": 42
   },
   {
-    "appid": 4197890,
-    "name": "The Last Cat in the Universe",
-    "final_price": 633,
-    "discount_percent": 30
-  },
-  {
     "appid": 4421010,
     "name": "Bills Must Be Paid",
     "final_price": 724,
@@ -214,6 +214,12 @@
     "name": "Grave Mistakes 〜幽々しき事態〜",
     "final_price": 885,
     "discount_percent": 25
+  },
+  {
+    "appid": 5208540,
+    "name": "How to Hunt: 俺たちの狩り",
+    "final_price": 539,
+    "discount_percent": 30
   },
   {
     "appid": 4456110,
