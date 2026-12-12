@@ -78,6 +78,12 @@
     "discount_percent": 60
   },
   {
+    "appid": 1496590,
+    "name": "Tchia",
+    "final_price": 850,
+    "discount_percent": 75
+  },
+  {
     "appid": 1509510,
     "name": "Settlement Survival",
     "final_price": 623,
@@ -220,11 +226,5 @@
     "name": "How to Hunt: 俺たちの狩り",
     "final_price": 539,
     "discount_percent": 30
-  },
-  {
-    "appid": 4456110,
-    "name": "アストロ採掘社",
-    "final_price": 400,
-    "discount_percent": 20
   }
 ]
