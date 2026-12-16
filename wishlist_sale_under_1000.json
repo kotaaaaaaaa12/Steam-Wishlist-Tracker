@@ -48,12 +48,6 @@
     "discount_percent": 90
   },
   {
-    "appid": 1496590,
-    "name": "Tchia",
-    "final_price": 850,
-    "discount_percent": 75
-  },
-  {
     "appid": 1509510,
     "name": "Settlement Survival",
     "final_price": 623,
@@ -70,12 +64,6 @@
     "name": "Poppy Playtime - Chapter 2",
     "final_price": 690,
     "discount_percent": 40
-  },
-  {
-    "appid": 1926520,
-    "name": "Ambulance Life: A Paramedic Simulator",
-    "final_price": 850,
-    "discount_percent": 75
   },
   {
     "appid": 1943950,
@@ -132,12 +120,6 @@
     "discount_percent": 40
   },
   {
-    "appid": 3672720,
-    "name": "Prison Escape Simulator: Dig Out",
-    "final_price": 522,
-    "discount_percent": 45
-  },
-  {
     "appid": 3876710,
     "name": "Pigeon: A Love Story",
     "final_price": 600,
@@ -160,12 +142,6 @@
     "name": "Machine Party",
     "final_price": 712,
     "discount_percent": 25
-  },
-  {
-    "appid": 4190710,
-    "name": "Shady job",
-    "final_price": 568,
-    "discount_percent": 42
   },
   {
     "appid": 4421010,
