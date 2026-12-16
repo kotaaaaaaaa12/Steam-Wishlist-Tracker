@@ -6,6 +6,12 @@
     "discount_percent": 60
   },
   {
+    "appid": 420530,
+    "name": "OneShot",
+    "final_price": 399,
+    "discount_percent": 60
+  },
+  {
     "appid": 493340,
     "name": "プラネットコースター",
     "final_price": 916,
@@ -54,10 +60,10 @@
     "discount_percent": 75
   },
   {
-    "appid": 1659040,
-    "name": "HITMAN World of Assassination",
-    "final_price": 340,
-    "discount_percent": 90
+    "appid": 1794680,
+    "name": "Vampire Survivors",
+    "final_price": 374,
+    "discount_percent": 25
   },
   {
     "appid": 1817490,
@@ -82,6 +88,12 @@
     "name": "FACEMINER",
     "final_price": 276,
     "discount_percent": 70
+  },
+  {
+    "appid": 3216520,
+    "name": "Sandcastle  |  サンドキャッスル",
+    "final_price": 980,
+    "discount_percent": 30
   },
   {
     "appid": 3244220,
@@ -118,12 +130,6 @@
     "name": "Prison Escape Simulator: Dig Out",
     "final_price": 522,
     "discount_percent": 45
-  },
-  {
-    "appid": 3834090,
-    "name": "YAPYAP",
-    "final_price": 840,
-    "discount_percent": 30
   },
   {
     "appid": 3876710,
