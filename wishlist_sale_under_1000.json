@@ -522,34 +522,10 @@
     "discount_percent": 50
   },
   {
-    "appid": 3079970,
-    "name": "Airport X-Ray Simulator",
-    "final_price": 900,
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 780,
     "discount_percent": 40
-  },
-  {
-    "appid": 3090570,
-    "name": "Time for Bed",
-    "final_price": 325,
-    "discount_percent": 50
-  },
-  {
-    "appid": 3107330,
-    "name": "Nodebuster",
-    "final_price": 227,
-    "discount_percent": 35
-  },
-  {
-    "appid": 3166810,
-    "name": "Insider Trading",
-    "final_price": 900,
-    "discount_percent": 40
-  },
-  {
-    "appid": 3167550,
-    "name": "デスクトップ小動物牧場",
-    "final_price": 408,
-    "discount_percent": 32
   },
   {
     "appid": 3168600,
