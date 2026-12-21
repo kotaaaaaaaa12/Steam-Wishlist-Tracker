@@ -522,6 +522,24 @@
     "discount_percent": 50
   },
   {
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 780,
+    "discount_percent": 40
+  },
+  {
+    "appid": 2972680,
+    "name": "ARK Fantastic Tames - Pyromane",
+    "final_price": 257,
+    "discount_percent": 67
+  },
+  {
+    "appid": 3014150,
+    "name": "1/8192",
+    "final_price": 280,
+    "discount_percent": 20
+  },
+  {
     "appid": 3079970,
     "name": "Airport X-Ray Simulator",
     "final_price": 900,
@@ -610,6 +628,12 @@
     "name": "ペンギンホテル2 -スネークペンギンの野望-",
     "final_price": 108,
     "discount_percent": 91
+  },
+  {
+    "appid": 3384190,
+    "name": "TrickShot Simulator",
+    "final_price": 420,
+    "discount_percent": 30
   },
   {
     "appid": 3401490,
