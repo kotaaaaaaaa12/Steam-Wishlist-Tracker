@@ -528,16 +528,40 @@
     "discount_percent": 40
   },
   {
-    "appid": 2708450,
-    "name": "Oh Deer",
-    "final_price": 308,
-    "discount_percent": 65
+    "appid": 3107330,
+    "name": "Nodebuster",
+    "final_price": 227,
+    "discount_percent": 35
+  },
+  {
+    "appid": 3166810,
+    "name": "Insider Trading",
+    "final_price": 900,
+    "discount_percent": 40
   },
   {
     "appid": 3167550,
     "name": "デスクトップ小動物牧場",
     "final_price": 408,
     "discount_percent": 32
+  },
+  {
+    "appid": 3168600,
+    "name": "Among Us 3D",
+    "final_price": 660,
+    "discount_percent": 40
+  },
+  {
+    "appid": 3216520,
+    "name": "Sandcastle  |  サンドキャッスル",
+    "final_price": 980,
+    "discount_percent": 30
+  },
+  {
+    "appid": 3242750,
+    "name": "Level Devil",
+    "final_price": 560,
+    "discount_percent": 30
   },
   {
     "appid": 3244220,
