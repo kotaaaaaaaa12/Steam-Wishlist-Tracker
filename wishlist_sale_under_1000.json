@@ -528,10 +528,34 @@
     "discount_percent": 40
   },
   {
-    "appid": 3107330,
-    "name": "Nodebuster",
-    "final_price": 227,
-    "discount_percent": 35
+    "appid": 2708450,
+    "name": "Oh Deer",
+    "final_price": 308,
+    "discount_percent": 65
+  },
+  {
+    "appid": 2726450,
+    "name": "Windowkill",
+    "final_price": 406,
+    "discount_percent": 30
+  },
+  {
+    "appid": 2737070,
+    "name": "Crime Simulator",
+    "final_price": 849,
+    "discount_percent": 50
+  },
+  {
+    "appid": 2744230,
+    "name": "どこかで見た”あのゲー”ムたちを棒人間でつくってみたけれど、果たしてあなたはクリアできるのか？2",
+    "final_price": 777,
+    "discount_percent": 30
+  },
+  {
+    "appid": 2805260,
+    "name": "POLY IMPULSE",
+    "final_price": 960,
+    "discount_percent": 40
   },
   {
     "appid": 3166810,
