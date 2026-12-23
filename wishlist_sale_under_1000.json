@@ -522,6 +522,12 @@
     "discount_percent": 50
   },
   {
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 780,
+    "discount_percent": 40
+  },
+  {
     "appid": 3166810,
     "name": "Insider Trading",
     "final_price": 900,
@@ -924,12 +930,6 @@
     "discount_percent": 20
   },
   {
-    "appid": 5208540,
-    "name": "How to Hunt: 俺たちの狩り",
-    "final_price": 539,
-    "discount_percent": 30
-  },
-  {
     "appid": 5313470,
     "name": "Figure Me Out",
     "final_price": 632,
@@ -964,5 +964,11 @@
     "name": "Supermarket Chaos",
     "final_price": 458,
     "discount_percent": 30
+  },
+  {
+    "appid": 5378110,
+    "name": "One More Lawn",
+    "final_price": 591,
+    "discount_percent": 40
   }
 ]
