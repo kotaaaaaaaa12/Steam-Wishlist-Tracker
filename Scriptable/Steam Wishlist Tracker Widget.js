@@ -1,10 +1,8 @@
-const url = "https://raw.githubusercontent.com/kotaaaaaaaa12/Steam-Wishlist-Tracker/main/wishlist_sale_under_1000.json";
+const url = "https://raw.githubusercontent.com/kotaaaaaaaa12/Steam-Wishlist-Tracker/refs/heads/main/wishlist_sale_under_1000.json";
 
 let req = new Request(url);
 req.headers = { "Cache-Control": "no-cache" };
 let text = await req.loadString();
-console.log("status: " + req.response.statusCode);
-console.log(text.slice(0, 200));
 let games = JSON.parse(text);
 
 // 重複排除（appidでユニーク）
