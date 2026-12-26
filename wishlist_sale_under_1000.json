@@ -534,6 +534,18 @@
     "discount_percent": 65
   },
   {
+    "appid": 2726450,
+    "name": "Windowkill",
+    "final_price": 406,
+    "discount_percent": 30
+  },
+  {
+    "appid": 2737070,
+    "name": "Crime Simulator",
+    "final_price": 849,
+    "discount_percent": 50
+  },
+  {
     "appid": 3166810,
     "name": "Insider Trading",
     "final_price": 900,
