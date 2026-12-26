@@ -522,6 +522,12 @@
     "discount_percent": 50
   },
   {
+    "appid": 2698420,
+    "name": "Restore Your Island",
+    "final_price": 780,
+    "discount_percent": 40
+  },
+  {
     "appid": 3166810,
     "name": "Insider Trading",
     "final_price": 900,
@@ -970,5 +976,11 @@
     "name": "One More Lawn",
     "final_price": 591,
     "discount_percent": 40
+  },
+  {
+    "appid": 5009390,
+    "name": "BOB LOGISTICS",
+    "final_price": 676,
+    "discount_percent": 20
   }
 ]
