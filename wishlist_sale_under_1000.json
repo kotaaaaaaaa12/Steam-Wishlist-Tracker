@@ -528,6 +528,12 @@
     "discount_percent": 40
   },
   {
+    "appid": 2708450,
+    "name": "Oh Deer",
+    "final_price": 308,
+    "discount_percent": 65
+  },
+  {
     "appid": 3166810,
     "name": "Insider Trading",
     "final_price": 900,
