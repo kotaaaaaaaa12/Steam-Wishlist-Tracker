@@ -516,6 +516,18 @@
     "discount_percent": 50
   },
   {
+    "appid": 2677310,
+    "name": "GRIDROAD",
+    "final_price": 600,
+    "discount_percent": 50
+  },
+  {
+    "appid": 3014150,
+    "name": "1/8192",
+    "final_price": 280,
+    "discount_percent": 20
+  },
+  {
     "appid": 3079970,
     "name": "Airport X-Ray Simulator",
     "final_price": 900,
